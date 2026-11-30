@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@surdeddd/bottom-sheet": "file:../..",
-    "solid-js": "^1.9.14"
+    "solid-js": "^2.0.4"
   },
   "devDependencies": {
     "typescript": "^5.9.3",
