@@ -459,7 +459,7 @@
     "react-dom": "^19.3.0",
     "rolldown": "^1.2.8",
     "size-limit": "^14.0.0",
-    "solid-js": "^1.9.15",
+    "solid-js": "^2.0.4",
     "svelte": "^5.57.1",
     "three": "^0.186.1",
     "tsup": "^9.0.0",
